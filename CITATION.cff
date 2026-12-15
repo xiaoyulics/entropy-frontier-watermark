@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this codebase or our theoretical framework in your research, please cite our paper."
+title: "Watermarking Post-Trained Language Models on the Entropy Frontier"
+type: software
+license: MIT
+authors:
+  - family-names: Gao
+    given-names: Zheng
+    affiliation: "University of New South Wales"
+  - family-names: Li
+    given-names: Xiaoyu
+    affiliation: "University of New South Wales"
+  - family-names: Xu
+    given-names: Feng
+    affiliation: "University of New South Wales"
+  - family-names: Li
+    given-names: Xun
+    affiliation: "CSIRO"
+  - family-names: Jiang
+    given-names: Jiaojiao
+    affiliation: "University of New South Wales"
+  - family-names: Sui
+    given-names: Yulei
+    affiliation: "University of New South Wales"
+  - family-names: Xing
+    given-names: Zhenchang
+    affiliation: "CSIRO"
+preferred-citation:
+  type: article
+  title: "Watermarking Post-Trained Language Models on the Entropy Frontier"
+  year: 2026
+  journal: "arXiv preprint"
+  authors:
+    - family-names: Gao
+      given-names: Zheng
+    - family-names: Li
+      given-names: Xiaoyu
+    - family-names: Xu
+      given-names: Feng
+    - family-names: Li
+      given-names: Xun
+    - family-names: Jiang
+      given-names: Jiaojiao
+    - family-names: Sui
+      given-names: Yulei
+    - family-names: Xing
+      given-names: Zhenchang

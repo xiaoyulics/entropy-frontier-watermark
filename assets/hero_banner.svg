@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 356" width="100%" role="img" aria-label="Watermarking Post-Trained Language Models on the Entropy Frontier">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F9FC"/>
+      <stop offset="100%" stop-color="#EEF3F9"/>
+    </linearGradient>
+    <linearGradient id="frontierFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#184E87" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#184E87" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Architectural Card (Renders Crisp in Both GitHub Light & Dark Modes) -->
+  <rect x="4" y="4" width="1192" height="348" rx="16" fill="url(#cardBg)" stroke="#CFD8E3" stroke-width="1.5"/>
+  <!-- Top Editorial Accent Bar -->
+  <path d="M 20 5.5 L 1180 5.5" stroke="#184E87" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Eyebrow Tag -->
+  <rect x="40" y="28" width="446" height="25" rx="6" fill="#E6EEF8"/>
+  <text x="54" y="45" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="700" letter-spacing="0.8" fill="#184E87">
+    OFFICIAL RESEARCH REPOSITORY  ·  UNSW &amp; CSIRO  ·  0.5B–32.8B SCALE
+  </text>
+
+  <!-- Main Display Title -->
+  <text x="40" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30.5" font-weight="800" letter-spacing="-0.4" fill="#141A21">
+    Watermarking Post-Trained Language Models
+  </text>
+  <text x="40" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30.5" font-weight="800" letter-spacing="-0.4" fill="#184E87">
+    on the Entropy Frontier
+  </text>
+
+  <!-- Subtitle (Fits Comfortably Left of Right Panel) -->
+  <text x="40" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#475361">
+    Recovering distortion-free watermark capacity without blunting reasoning or native serving speed.
+  </text>
+
+  <!-- Authors Line + Affiliations Subline -->
+  <text x="40" y="188" font-family="Georgia, 'Linux Libertine', 'Times New Roman', serif" font-size="13.8" fill="#1F2730">
+    <tspan font-weight="700">Zheng Gao</tspan><tspan baseline-shift="super" font-size="9.5" fill="#8E5515">1,*</tspan>  · 
+    <tspan font-weight="700">Xiaoyu Li</tspan><tspan baseline-shift="super" font-size="9.5" fill="#8E5515">1,*</tspan>  · 
+    <tspan>Feng Xu</tspan><tspan baseline-shift="super" font-size="9.5" fill="#56616E">1</tspan>  · 
+    <tspan>Xun Li</tspan><tspan baseline-shift="super" font-size="9.5" fill="#56616E">2</tspan>  · 
+    <tspan>Jiaojiao Jiang</tspan><tspan baseline-shift="super" font-size="9.5" fill="#56616E">1</tspan>  · 
+    <tspan>Yulei Sui</tspan><tspan baseline-shift="super" font-size="9.5" fill="#56616E">1</tspan>  · 
+    <tspan>Zhenchang Xing</tspan><tspan baseline-shift="super" font-size="9.5" fill="#56616E">2</tspan>
+  </text>
+  <text x="40" y="208" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#64707F">
+    ¹University of New South Wales   ·   ²CSIRO   ·   *Equal contribution
+  </text>
+
+  <!-- Three Signature Highlight Slabs -->
+  <!-- Card 1: Policy-Gap Attribution -->
+  <rect x="40" y="228" width="242" height="94" rx="10" fill="#EBF2FA" stroke="#C5D7EC" stroke-width="1"/>
+  <text x="56" y="253" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.0" font-weight="700" letter-spacing="0.3" fill="#184E87">
+    1 · POLICY-GAP BOTTLENECK
+  </text>
+  <text x="56" y="282" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="21.5" font-weight="800" fill="#141A21">
+    70.6% – 81.7%
+  </text>
+  <text x="56" y="304" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" fill="#4A5563">
+    of 30-layer SynthID-Text loss
+  </text>
+
+  <!-- Card 2: Single-Checkpoint Frontier-DPO -->
+  <rect x="296" y="228" width="246" height="94" rx="10" fill="#E9F5F2" stroke="#BFE0D9" stroke-width="1"/>
+  <text x="312" y="253" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.0" font-weight="700" letter-spacing="0.3" fill="#15685A">
+    2 · MERGED FRONTIER-DPO
+  </text>
+  <text x="312" y="282" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="21.5" font-weight="800" fill="#141A21">
+    98.7% – 99.0%
+  </text>
+  <text x="312" y="304" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" fill="#4A5563">
+    native speed · 84–95% GSM8K
+  </text>
+
+  <!-- Card 3: GPU Bellman-Frontier -->
+  <rect x="556" y="228" width="246" height="94" rx="10" fill="#F9F2E7" stroke="#E5D1B3" stroke-width="1"/>
+  <text x="572" y="253" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.0" font-weight="700" letter-spacing="0.3" fill="#8E5515">
+    3 · GPU BELLMAN-FRONTIER
+  </text>
+  <text x="572" y="282" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="21.5" font-weight="800" fill="#141A21">
+    3.6 µs / ctx
+  </text>
+  <text x="572" y="304" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" fill="#4A5563">
+    738.5× vs CPU · 0 RM calls
+  </text>
+
+  <!-- Right Panel: Geometric Entropy Frontier Mini-Diagram -->
+  <rect x="826" y="28" width="338" height="294" rx="12" fill="#FFFFFF" stroke="#D3DBE6" stroke-width="1.2"/>
+  <text x="848" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#141A21">
+    Contextual Entropy Frontier  H*(R, B)
+  </text>
+  <text x="848" y="71" font-family="Georgia, serif" font-size="11.5" font-style="italic" fill="#56616E">
+    q*(y | x) ∝ p(y | x)^θ · exp(μ r(x, y))
+  </text>
+
+  <!-- Plot Axes -->
+  <line x1="866" y1="264" x2="1142" y2="264" stroke="#343D48" stroke-width="1.5"/>
+  <line x1="866" y1="264" x2="866" y2="94" stroke="#343D48" stroke-width="1.5"/>
+  <text x="1004" y="287" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.8" font-weight="600" fill="#343D48">
+    Reference KL Budget  B(q)
+  </text>
+  <text x="844" y="179" text-anchor="middle" transform="rotate(-90 844 179)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.8" font-weight="600" fill="#343D48">
+    Watermark Ceiling  H(q)
+  </text>
+
+  <!-- Shaded Feasible Frontier Region & Square-Root Curve -->
+  <path d="M 890 236 C 892 174, 956 128, 1064 124 L 1130 124 L 1130 263 L 890 263 Z" fill="url(#frontierFill)"/>
+  <path d="M 890 236 C 892 174, 956 128, 1064 124 L 1130 124" fill="none" stroke="#184E87" stroke-width="3.4" stroke-linecap="round"/>
+
+  <!-- Steep Start Annotation -->
+  <text x="898" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.8" font-weight="700" fill="#141A21">
+    Steep surge: ΔH = Θ(√(B − B_min))
+  </text>
+
+  <!-- G_policy Double Arrow from BoN-k / Suboptimal Policy to Frontier -->
+  <line x1="984" y1="146" x2="984" y2="225" stroke="#184E87" stroke-width="1.8" stroke-dasharray="3,2"/>
+  <polygon points="984,139 979.5,148 988.5,148" fill="#184E87"/>
+  <polygon points="984,231 979.5,222 988.5,222" fill="#184E87"/>
+  <text x="992" y="189" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.0" font-weight="700" fill="#184E87">
+    G_policy (71–82%)
+  </text>
+
+  <!-- Key Anchor Points -->
+  <!-- Alignment Edge theta=1 -->
+  <circle cx="890" cy="236" r="6.2" fill="#D48423" stroke="#141A21" stroke-width="1.3"/>
+  <text x="876" y="254" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.0" font-weight="700" fill="#8E5515">
+    θ=1 (DPO)
+  </text>
+
+  <!-- Best-of-k Point -->
+  <rect x="978.5" y="233" width="11" height="11" rx="2" fill="#B03A2E" stroke="#141A21" stroke-width="1.2"/>
+  <text x="995" y="243" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.0" font-weight="600" fill="#922B21">
+    Best-of-k
+  </text>
+
+  <!-- Max-Entropy Saturation theta=0 -->
+  <polygon points="1064,116 1072,124 1064,132 1056,124" fill="#15685A" stroke="#141A21" stroke-width="1.3"/>
+  <text x="1050" y="145" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.0" font-weight="700" fill="#15685A">
+    θ=0 (B_sat)
+  </text>
+
+  <!-- Bottom Legend Footer Inside Card -->
+  <text x="848" y="308" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.2" fill="#56616E">
+    0 &lt; θ* &lt; 1 flattens phrasing skew · keeps j=1 math sharp
+  </text>
+</svg>

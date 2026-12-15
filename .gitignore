@@ -1,0 +1,29 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+
+# Environments
+.venv/
+venv/
+ENV/
+
+# HuggingFace / Checkpoint caches
+checkpoints/
+ref_cache/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.lock
+
+# OS & Editor
+.DS_Store
+.idea/
+.vscode/
+*.swp

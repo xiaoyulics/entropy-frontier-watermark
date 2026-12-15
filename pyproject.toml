@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "entropy-frontier-watermark"
+version = "1.0.0"
+description = "Official implementation of 'Watermarking Post-Trained Language Models on the Entropy Frontier': Frontier-DPO, Bellman-Frontier GPU DualSolve, and Policy-vs-Coupling Gap Profiler."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+  { name = "Zheng Gao", email = "zheng.gao1@unsw.edu.au" },
+  { name = "Xiaoyu Li", email = "xiaoyu.li2@unsw.edu.au" },
+  { name = "Feng Xu" },
+  { name = "Xun Li" },
+  { name = "Jiaojiao Jiang" },
+  { name = "Yulei Sui" },
+  { name = "Zhenchang Xing" },
+]
+keywords = [
+  "large-language-models",
+  "watermarking",
+  "distortion-free-watermark",
+  "post-training",
+  "dpo",
+  "rlhf",
+  "rlvr",
+  "synthid-text",
+  "convex-duality",
+]
+dependencies = [
+  "numpy>=1.24",
+  "scipy>=1.10",
+  "torch>=2.1",
+  "matplotlib>=3.7",
+]
+
+[project.optional-dependencies]
+llm = [
+  "transformers>=4.44",
+  "datasets>=2.19",
+  "peft>=0.12",
+  "accelerate>=0.33",
+  "bitsandbytes>=0.43",
+]
+dev = [
+  "pytest>=7.4",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

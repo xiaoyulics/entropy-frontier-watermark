@@ -1,0 +1,12 @@
+# Core library, TorchScript DualSolve, gap profiler, tests & figure reproduction
+numpy>=1.24.0
+scipy>=1.10.0
+torch>=2.1.0
+matplotlib>=3.7.0
+
+# Optional: 0.5B-32.8B LLM fleet audits, Bellman-Frontier serving & QLoRA Frontier-DPO
+# transformers>=4.44.0
+# datasets>=2.19.0
+# peft>=0.12.0
+# accelerate>=0.33.0
+# bitsandbytes>=0.43.0

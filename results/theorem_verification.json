@@ -1,0 +1,51 @@
+{
+  "overall_passed": true,
+  "timestamp": "2026-12-11T11:29:55Z",
+  "suites": {
+    "suite_1_contextual_frontier_steep_start": {
+      "passed": true,
+      "duality_gap": 2.220446049250313e-16,
+      "primal_r_violation": 1.1102230246251565e-16,
+      "primal_b_violation": 0.0,
+      "envelope_dB_rel_err": 1.467363537284309e-10,
+      "envelope_dR_rel_err": 1.0036402647353439e-10,
+      "steep_start_log_exponent": 0.49946444416642255
+    },
+    "suite_2_frontier_dpo_markov_lift": {
+      "passed": true,
+      "num_variable_length_sequences": 40,
+      "max_markov_tree_normalization_err": 2.220446049250313e-16,
+      "unnormalized_tree_mass_at_theta_0.5": 4.5241946286678205,
+      "exact_closed_form_kkt_grad_norm": 8.673635455787528e-19,
+      "frontier_dpo_lbfgs_vs_closed_form_tv": 2.121373960229347e-08,
+      "matched_reward_sequence_entropy_gain_nats": 0.2201292081164341,
+      "mean_length_std_dpo_vs_frontier_dpo": [
+        3.9174,
+        3.9087
+      ]
+    },
+    "suite_3_degenerations_and_dual_logit": {
+      "passed": true,
+      "edge_exact_degeneration_tv": 5.973530453921502e-17,
+      "edge_sqrt_1e12_pinsker_tv": 4.9681233530662586e-06,
+      "saturation_degeneration_tv": 9.562663161322149e-17,
+      "naive_temp_isomorphism_tv": 8.974822295927665e-17,
+      "naive_temp_strict_reward_drop": 0.1584078926122019,
+      "bellman_dual_logit_tv": 8.241632231145567e-17,
+      "collinear_prior_zero_gain_err": 2.6645352591003757e-15
+    },
+    "suite_4_batched_solver_and_bf16": {
+      "passed": true,
+      "batch_size_tested": 128,
+      "batched_cpu_time_ms": 10.684,
+      "max_entropy_err_vs_exact": 1.0474202394306076e-08,
+      "max_constraint_violation": 7.92726928544596e-09,
+      "bf16_extreme_collinear_adjoint_finite": true
+    },
+    "suite_5_covariance_and_multiplicity": {
+      "passed": true,
+      "covariance_law_abs_err": 2.7965740834190456e-10,
+      "margin_bound_violations_out_of_10000": 0
+    }
+  }
+}
